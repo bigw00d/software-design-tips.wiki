@@ -1,6 +1,9 @@
 ## example
 
-### class diagram
+### class diagram(bad example)
+![bad bridge example1](https://github.com/bigw00d/software-design/blob/master/img/bad_example_bridge_classes.png)
+
+### class diagram with bridge pattern
 ![good bridge example1](https://github.com/bigw00d/software-design/blob/master/img/example_bridge_classes.png)
 
 ### code
