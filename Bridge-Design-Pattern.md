@@ -4,7 +4,8 @@
 ![good bridge example1](https://github.com/bigw00d/software-design/blob/master/img/example_bridge_classes.png)
 
 ### code
-`class Program
+```
+class Program
 {
     static void Main(string[] args)
     {
@@ -20,4 +21,5 @@
         pc_win.accessInternet();  // -> inputCommand()
         pc_linux.accessInternet();
     }
-}`
+}
+```
