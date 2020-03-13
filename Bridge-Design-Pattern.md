@@ -21,8 +21,8 @@ class Program
         pc_win.accessFile();  // -> inputCommand()
         pc_linux.accessFile();
 
-        pc_win.accessInternet();  // -> inputCommand()
-        pc_linux.accessInternet();
+        npc_win.accessInternet();  // -> inputCommand()
+        npc_linux.accessInternet();
     }
 }
 ```
