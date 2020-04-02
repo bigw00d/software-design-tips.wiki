@@ -1,6 +1,7 @@
 # Software Design Tips
 
 ## Design Pattern(GoF)
-* [[Bridge Design Pattern|Bridge Design Pattern]]
-* [[Composite Design Pattern|Composite Design Pattern]]
+* [[Bridge Design|Bridge Design Pattern]]
+* [[Composite Design|Composite Design Pattern]]
 * [[Factory Method|Factory Method]]
+* [[Adapter|Adapter]]
